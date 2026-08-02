@@ -44,3 +44,4 @@ app-example
 
 # agent skills
 .agents/skills
+config.bat
